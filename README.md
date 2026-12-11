@@ -5,10 +5,10 @@
 </div>
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&section=header&text=Dilshad%20Alam&fontSize=36&fontAlign=50&animation=fadeIn" alt="Dilshad Alam Banner">
 
-<p><em><span style="color:#00c2ff; font-weight:600">Senior Software Engineer</span> at <a href="https://www.bacancytechnology.com/">Bacancy Technology</a>
+<p><em><span style="color:#00c2ff; font-weight:600">Senior Software Engineer (Flutter)</span> at <a href="https://www.bacancytechnology.com/">Algorism IT Services LLP</a>
 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 </em></p>
-<p><em><span style="color:#ff4d94; font-weight:600">Formerly Software Engineer (Mobile Apps)</span> at <a href="https://www.neosofttech.com/">NeoSoft Technology</a>
+<p><em><span style="color:#ff4d94; font-weight:600">Formerly Software Engineer (Mobile Apps)</span> at <a href="https://www.neosofttech.com/">Bacancy Technology</a>
 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 </em></p>
 
@@ -57,6 +57,7 @@ const dilshad = {
     },
     "backend": {
       "Node.js": "⭐⭐⭐⭐",
+      "Express.js": "⭐⭐⭐⭐",
       "Spring Boot": "⭐"
     },
     "googleServices": {
